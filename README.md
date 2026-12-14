@@ -1,4 +1,4 @@
-# 42_cub3D
+# cub3D
 RayCaster with miniLibX - Wolfenstein Light
 Please execute with ./cub3d [infile.cub]
 (one argument serving as input file for game config required)
